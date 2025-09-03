@@ -28,5 +28,17 @@
     "tailwindcss": "^3.4.1",
     "typescript": "^5.2.2",
     "vite": "^7.0.2"
-  }
+  },
+  "description": "A beautiful, feature-rich todo application built with React, TypeScript, and Tailwind CSS. TaskFlow helps you organize your tasks with priority levels, due dates, and an intuitive interface designed for productivity.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Neer1807/TaskFlow-Modern-Todo-Application.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Neer1807/TaskFlow-Modern-Todo-Application/issues"
+  },
+  "homepage": "https://github.com/Neer1807/TaskFlow-Modern-Todo-Application#readme"
 }
